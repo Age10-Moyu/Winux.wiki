@@ -1,6 +1,4 @@
-<details>
-<summary>Title</summary>
-
-test
-
-</details>
+> [!IMPORTANT]
+> 我们仍在测试此维基界面，可能会出现大量不稳定因素，请小心。
+> [!WARNING]
+> 维基属于公共环境，请不要对其做出破坏性行为。
